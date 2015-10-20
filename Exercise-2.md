@@ -1,13 +1,13 @@
 **Work Assignments of Each Member in the Group:**
 
-Walker, Courtney: Reviews Daniel Murray's work. 
+Walker, Courtney: Reviews Daniel Murray's work. Requirements Analysis Introduction and Glossary.
 
-Williams, Piper S.: Reviews Courtney Walker's work. 
+Williams, Piper S.: Reviews Courtney Walker's work. Requirements Analysis General Requirements. 
 
-Tan, Mingqin: Reviews Piper Williams' work. 
+Tan, Mingqin: Reviews Piper Williams' work. Requirements Analysis Student Requirements. 
 
-Wang, Tianbo: Reviews Mingqin Tan's work. 
+Wang, Tianbo: Reviews Mingqin Tan's work. Requirements Analysis Faculty Requirements. 
 
-Cameron, Cody: Reviews Tianbo Wang's work. 
+Cameron, Cody: Reviews Tianbo Wang's work. Requirements Analysis System Requirements. 
 
-Murray, Daniel B.: Reviews Cody Cody's work. 
+Murray, Daniel B.: Reviews Cody Cody's work. Requirements Analysis Users. 
