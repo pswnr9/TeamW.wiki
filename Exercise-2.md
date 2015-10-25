@@ -4,7 +4,7 @@ Walker, Courtney: Reviews Daniel Murray's work. Requirements Analysis Introducti
 
 Williams, Piper S.: Reviews Courtney Walker's work. Requirements Analysis General Requirements. Architecture Design Diagram. 
 
-Tan, Mingqin: Reviews Piper Williams' work. Requirements Analysis Student Requirements. Crows Foot Diagram. 
+Tan, Mingqin: Reviews Piper Williams' work. Requirements Analysis Administration Requirements. Crows Foot Diagram. 
 
 Wang, Tianbo: Reviews Mingqin Tan's work. Requirements Analysis Faculty Requirements. Class Diagram. 
 
