@@ -1,11 +1,30 @@
-Courtney Walker
+**2001H Engineering Library - Thursday October 29 - 2:30-4:30**
+Attendance: Courtney, Piper, Cody, Daniel, Mingqin, Tianbo
 
-Piper Williams
+Courtney Walker:
+-Testing scenarios documented on separate Wiki page, linked to sprints
+Detailed, step by step instructions that allow a TA to check out the master branch and build/deploy the project
 
-Cody Cameron
+Piper Williams: 
+-Sprint Documentation 
+-Skeleton of UI fully developed
+-Stub­calls for all interactive elements of UI.
 
-Daniel Murray
+Cody Cameron: 
+-Organize GIT repository
+-Varies by Group,Skeleton of UI fully developed
+-Stub­calls for all interactive elements of UI.
 
-Mingqin Tan
+Daniel Murray:
+-Management of users
+-Management of data entry components
 
-Tianbo Wang
+Mingqin Tan:
+-Finalize ERD
+-Creation DDL
+-Implement DB, seed data for development
+
+Tianbo Wang:
+-Finalize ERD
+-Creation DDL
+-Implement DB, seed data for development
