@@ -6,6 +6,8 @@ Courtney Walker:
 Detailed, step by step instructions that allow a TA to check out the master branch and build/deploy the project
 -*Link to prototype*
 http://groupw-cwc22.rhcloud.com/
+-Testing scenarios
+https://github.com/pswnr9/TeamW/wiki/Testing-Scenarios
 
 Piper Williams: 
 -Sprint Documentation 
