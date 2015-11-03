@@ -28,3 +28,8 @@ Tianbo Wang:
 -Finalize ERD
 -Creation DDL
 -Implement DB, seed data for development
+
+
+
+*NEED* 
+Development and testing scenarios. Link to prototype. 
