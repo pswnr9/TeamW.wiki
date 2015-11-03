@@ -5,19 +5,23 @@ Courtney Walker:
 -Testing scenarios documented on separate Wiki page, linked to sprints
 Detailed, step by step instructions that allow a TA to check out the master branch and build/deploy the project
 
+
 Piper Williams: 
 -Sprint Documentation 
 -Skeleton of UI fully developed
 -Stub­calls for all interactive elements of UI.
+-Added in a home.php for users to login to the website.
 
 Cody Cameron: 
 -Organize GIT repository
 -Varies by Group,Skeleton of UI fully developed
 -Stub­calls for all interactive elements of UI.
+-Added in firstform.php to begin the flow of forms.
 
 Daniel Murray:
 -Management of users
 -Management of data entry components
+
 
 Mingqin Tan:
 -Finalize ERD
