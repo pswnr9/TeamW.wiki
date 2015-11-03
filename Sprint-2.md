@@ -1,2 +1,4 @@
-The Sprint wiki page must document who attended the meeting
-and the place & time or virtual setting. During the meeting, the team should review the Sprint milestone targets.
+2001G Engineering Library - Tuesday, November 3rd- 3:30-5:30 
+Attendance: Courtney, Piper, Cody, Daniel, Mingqin, Tianbo
+
+Courtney, Walker: 
