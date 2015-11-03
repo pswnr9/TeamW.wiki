@@ -29,7 +29,7 @@ Tianbo Wang:
 -Creation DDL
 -Implement DB, seed data for development
 
-
-
 *NEED* 
-Development and testing scenarios. Link to prototype. 
+Development and testing scenarios. 
+*Link to prototype*
+http://groupw-cwc22.rhcloud.com/
