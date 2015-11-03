@@ -43,4 +43,4 @@ Development and testing scenarios.
 http://groupw-cwc22.rhcloud.com/
 
 Finalize ERD
-http://i65.tinypic.com/29fyp0y.png
+![](http://i65.tinypic.com/29fyp0y.png)
