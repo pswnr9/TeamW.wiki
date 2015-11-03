@@ -45,9 +45,5 @@ Tianbo Wang:
 -Creation DDL
 -Implement DB, seed data for development
 
-*NEED* 
-Development and testing scenarios. 
-
-
 Finalize ERD
 ![](http://i65.tinypic.com/29fyp0y.png)
