@@ -37,3 +37,6 @@ Tianbo Wang:
 Development and testing scenarios. 
 *Link to prototype*
 http://groupw-cwc22.rhcloud.com/
+
+Finalize ERD
+http://i65.tinypic.com/29fyp0y.png
