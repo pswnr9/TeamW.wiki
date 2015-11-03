@@ -8,6 +8,8 @@ Detailed, step by step instructions that allow a TA to check out the master bran
 http://groupw-cwc22.rhcloud.com/
 -Testing scenarios
 https://github.com/pswnr9/TeamW/wiki/Testing-Scenarios
+-Deployment Instructions 
+Instructions on how to check out the master branch and build/deploy the project. We have a github account named Team W that we are all a part of. In our group we have also including the professor and the TA’s so they can see what we have added. First, you would need to go to https://github.com/ and sign on to your github account. After, you are signed in look in the right hand corner of the page where is says “your repositories” and look for pswnr9/TeamW click that. Go to the folder “application” once that is open it shows different folders that are containing different components of our project. Openshift put a bunch of the folders on there to help us get started. The ones we have added that you can build/deploy on for user interface the folder is titled views. The folders models and controllers are going to have the logic part of what we have done so far that you can also build/deploy in. 
 
 Piper Williams: 
 -Sprint Documentation 
