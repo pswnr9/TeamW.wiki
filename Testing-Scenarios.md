@@ -1,3 +1,1 @@
-This wiki page will be used to test the scenarios
-
-I need to email the professor and both TA's tomorrow by midnight our first sprint and a link for them to easily get to it
+There was not much to test this time around besides the log in and log out. Which was tested. For this sprint I was only assigned to testing and documentation which, both had no coding. We did not think this through when we were assigning people roles last week. We just went through each box and I was the last two therefore, I got all the typing. So I designed what we would like the out come of the forms to look like in the end. For the next sprint we switched roles.  
