@@ -4,7 +4,8 @@ Attendance: Courtney, Piper, Cody, Daniel, Mingqin, Tianbo
 Courtney Walker:
 -Testing scenarios documented on separate Wiki page, linked to sprints
 Detailed, step by step instructions that allow a TA to check out the master branch and build/deploy the project
-
+-*Link to prototype*
+http://groupw-cwc22.rhcloud.com/
 
 Piper Williams: 
 -Sprint Documentation 
@@ -39,8 +40,7 @@ Tianbo Wang:
 
 *NEED* 
 Development and testing scenarios. 
-*Link to prototype*
-http://groupw-cwc22.rhcloud.com/
+
 
 Finalize ERD
 ![](http://i65.tinypic.com/29fyp0y.png)
