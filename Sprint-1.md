@@ -33,6 +33,8 @@ Cody Cameron:
 Daniel Murray:
 -Management of users
 -Management of data entry components
+Commit 1: https://github.com/pswnr9/TeamW/commit/503781735be3dfb739c6843c9400d01818a64c78
+  -Created models with some methods for the forms, accounts, and utility
 
 
 Mingqin Tan:
