@@ -1,4 +1,4 @@
-**2001H Engineering Library - Thursday October 29 - 2:30-4:30**
+![](http://i63.tinypic.com/33tm9ur.jpg)**2001H Engineering Library - Thursday October 29 - 2:30-4:30**
 Attendance: Courtney, Piper, Cody, Daniel, Mingqin, Tianbo
 
 ### Courtney Walker:
