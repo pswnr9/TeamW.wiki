@@ -1,4 +1,4 @@
-![](http://i63.tinypic.com/33tm9ur.jpg)**2001H Engineering Library - Thursday October 29 - 2:30-4:30**
+**2001H Engineering Library - Thursday October 29 - 2:30-4:30**
 Attendance: Courtney, Piper, Cody, Daniel, Mingqin, Tianbo
 
 ### Courtney Walker:
@@ -7,7 +7,7 @@ Attendance: Courtney, Piper, Cody, Daniel, Mingqin, Tianbo
 Detailed, step by step instructions that allow a TA to check out the master branch and build/deploy the project
 
 -Design of the project
-http://i63.tinypic.com/33tm9ur.jpg
+![](http://i63.tinypic.com/33tm9ur.jpg)
 
 -*Link to prototype*
 http://groupw-cwc22.rhcloud.com/
