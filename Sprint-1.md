@@ -1,7 +1,8 @@
 **2001H Engineering Library - Thursday October 29 - 2:30-4:30**
 Attendance: Courtney, Piper, Cody, Daniel, Mingqin, Tianbo
 
-Courtney Walker:
+### Courtney Walker:
+
 -Testing scenarios documented on separate Wiki page, linked to sprints
 Detailed, step by step instructions that allow a TA to check out the master branch and build/deploy the project
 
@@ -14,37 +15,55 @@ https://github.com/pswnr9/TeamW/wiki/Testing-Scenarios
 -Deployment Instructions 
 Instructions on how to check out the master branch and build/deploy the project. We have a github account named Team W that we are all a part of. In our group we have also including the professor and the TA’s so they can see what we have added. First, you would need to go to https://github.com/ and sign on to your github account. After, you are signed in look in the right hand corner of the page where is says “your repositories” and look for pswnr9/TeamW click that. Go to the folder “application” once that is open it shows different folders that are containing different components of our project. Openshift put a bunch of the folders on there to help us get started. The ones we have added that you can build/deploy on for user interface the folder is titled views. The folders models and controllers are going to have the logic part of what we have done so far that you can also build/deploy in. 
 
-Piper Williams: 
+### Piper Williams: 
+
 -Sprint Documentation 
+
 -Skeleton of UI fully developed
+
 -Stub­calls for all interactive elements of UI.
+
 -Added in a home.php for users to login to the website.
+
 https://github.com/pswnr9/TeamW/commit/44d17fc06f7e3b3984d9f732fae9457f772b3d6e
 https://github.com/pswnr9/TeamW/commit/52fdee17ca3b79f9436001a26024b6e03eb79ab2
 https://github.com/pswnr9/TeamW/commit/9168bfd9122ed97b293c0bf42037698a242cfb47
 https://github.com/pswnr9/TeamW/commit/ae89c2e86f926fce441dbea456b487d0198cb606
 
-Cody Cameron: 
+### Cody Cameron: 
+
 -Organize GIT repository
+
 -Varies by Group,Skeleton of UI fully developed
+
 -Stub­calls for all interactive elements of UI.
+
 -Added in firstform.php to begin the flow of forms.
 
-Daniel Murray:
+### Daniel Murray:
+
 -Management of users
+
 -Management of data entry components
-Commit 1: https://github.com/pswnr9/TeamW/commit/503781735be3dfb739c6843c9400d01818a64c78
-  -Created models with some methods for the forms, accounts, and utility
+
+[Commit 1](https://github.com/pswnr9/TeamW/commit/503781735be3dfb739c6843c9400d01818a64c78):
+Created models with some methods for the forms, accounts, and utility
 
 
-Mingqin Tan:
+### Mingqin Tan:
+
 -Finalize ERD
+
 -Creation DDL
+
 -Implement DB, seed data for development
 
-Tianbo Wang:
+### Tianbo Wang:
+
 -Finalize ERD
+
 -Creation DDL
+
 -Implement DB, seed data for development
 
 Finalize ERD
