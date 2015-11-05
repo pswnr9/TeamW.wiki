@@ -70,4 +70,4 @@ Created models with some methods for the forms, accounts, and utility
 -Implement DB, seed data for development
 
 Finalize ERD
-![](http://i65.tinypic.com/29fyp0y.png)
+![](http://i65.tinypic.com/2ic8m4k.jpg)
