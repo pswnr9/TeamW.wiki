@@ -43,6 +43,14 @@ https://github.com/pswnr9/TeamW/commit/ae89c2e86f926fce441dbea456b487d0198cb606
 
 -Added in firstform.php to begin the flow of forms.
 
+https://github.com/pswnr9/TeamW/commit/a8f8b0df2072a53d482ba352c49b643d690dfac5
+https://github.com/pswnr9/TeamW/commit/99b3bf7c921184b069e5d48738d4ef4fc61f7a7d
+https://github.com/pswnr9/TeamW/commit/375e385fc16bc2305991edeb631cd35097ba1429
+https://github.com/pswnr9/TeamW/commit/debcab042010fe9c7004e79e88b86bd18d4b9a1d
+https://github.com/pswnr9/TeamW/commit/82cafd32e9496d2645d50e9b6cbb96155100b009
+https://github.com/pswnr9/TeamW/commit/fcd30a7c013b8bcce1310f782a6440a205e0a6cd
+https://github.com/pswnr9/TeamW/commit/a6da7a2917b572258b0fc0d901450fa718ec9ed0
+
 ### Daniel Murray:
 
 -Management of users
