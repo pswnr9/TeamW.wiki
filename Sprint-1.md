@@ -37,7 +37,7 @@ https://github.com/pswnr9/TeamW/commit/ae89c2e86f926fce441dbea456b487d0198cb606
 
 -Organize GIT repository
 
--Varies by Group,Skeleton of UI fully developed
+-Skeleton of UI fully developed
 
 -Stub­calls for all interactive elements of UI.
 
