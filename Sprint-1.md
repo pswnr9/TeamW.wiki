@@ -59,7 +59,7 @@ Created models with some methods for the forms, accounts, and utility
 
 The ERD underneath
 
-[erd](http://i65.tinypic.com/2ic8m4k.jpg)
+[erd version2](http://i65.tinypic.com/2ic8m4k.jpg)
 
 -Creation DDL
 
@@ -71,7 +71,7 @@ The ERD underneath
 
 -Finalize ERD
 
-
+[erd version1](https://lh4.googleusercontent.com/-0ZnYKjcBrxzdrW7cUR3_eWMx49MMaUUvIE8d0ljLavuljC0U9vBgxHNHwZTRnsKb32q0Q=w2560-h1324)
 
 -Creation DDL
 
