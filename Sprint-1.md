@@ -65,15 +65,19 @@ The ERD underneath
 
 -Implement DB, seed data for development
 
-[add SQL](https://github.com/pswnr9/TeamW/commit/1dc099e98e985542c39a609dade98472dbfcd50f)
+[add SQL version2](https://github.com/pswnr9/TeamW/commit/1dc099e98e985542c39a609dade98472dbfcd50f)
 
 ### Tianbo Wang:
 
 -Finalize ERD
 
+
+
 -Creation DDL
 
 -Implement DB, seed data for development
+
+[sql version1](https://github.com/pswnr9/TeamW/commit/f4395a3c0bf7b686762796f56fb412716adcc851)
 
 Finalize ERD
 ![](http://i65.tinypic.com/2ic8m4k.jpg)
