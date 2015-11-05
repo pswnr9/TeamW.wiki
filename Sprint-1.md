@@ -56,10 +56,12 @@ Created models with some methods for the forms, accounts, and utility
 ### Mingqin Tan:
 
 -Finalize ERD
+The ERD underneath
+[erd](http://i65.tinypic.com/2ic8m4k.jpg)
 
 -Creation DDL
-
 -Implement DB, seed data for development
+[add SQL](https://github.com/pswnr9/TeamW/commit/1dc099e98e985542c39a609dade98472dbfcd50f)
 
 ### Tianbo Wang:
 
