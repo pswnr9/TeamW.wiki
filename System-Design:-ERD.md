@@ -1,1 +1,1 @@
-[[ERD.png]]]
+[[ERD.png]]
