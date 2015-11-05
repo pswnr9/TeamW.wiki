@@ -58,6 +58,7 @@ Created models with some methods for the forms, accounts, and utility
 -Finalize ERD
 
 The ERD underneath
+
 [erd](http://i65.tinypic.com/2ic8m4k.jpg)
 
 -Creation DDL
