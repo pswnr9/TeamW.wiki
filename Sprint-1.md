@@ -28,6 +28,8 @@ Instructions on how to check out the master branch and build/deploy the project.
 
 -Added in a home.php for users to login to the website.
 
+-Created a CSS file to begin creating style for the website
+
 https://github.com/pswnr9/TeamW/commit/44d17fc06f7e3b3984d9f732fae9457f772b3d6e
 https://github.com/pswnr9/TeamW/commit/52fdee17ca3b79f9436001a26024b6e03eb79ab2
 https://github.com/pswnr9/TeamW/commit/9168bfd9122ed97b293c0bf42037698a242cfb47
@@ -41,7 +43,9 @@ https://github.com/pswnr9/TeamW/commit/ae89c2e86f926fce441dbea456b487d0198cb606
 
 -Stub­calls for all interactive elements of UI.
 
--Added in firstform.php to begin the flow of forms.
+-Added in firstform.php to begin the flow of forms, styled CSS
+
+-Placed application on Openshift
 
 https://github.com/pswnr9/TeamW/commit/a8f8b0df2072a53d482ba352c49b643d690dfac5
 https://github.com/pswnr9/TeamW/commit/99b3bf7c921184b069e5d48738d4ef4fc61f7a7d
