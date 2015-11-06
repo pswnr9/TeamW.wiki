@@ -4,9 +4,9 @@ We are developing a web based application to process a paper security form syste
 
 Table of Contents:
 
-1. Exercise 2
+1. <a href="https://github.com/pswnr9/TeamW/wiki/Exercise-2">Exercise 2</a>
 
-2. Sprint 1
+2. <a href="https://github.com/pswnr9/TeamW/wiki/Sprint-1">Sprint 1</a>
 
 Group Members:
 
