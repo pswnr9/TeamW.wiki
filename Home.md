@@ -9,9 +9,15 @@ Table of Contents:
 2. Sprint 1
 
 Group Members:
+
 Courtney Walker
+
 Cody Cameron
+
 Daniel Murray
+
 Piper Williams
+
 Tianbo Wang
+
 Mingqin Tan
