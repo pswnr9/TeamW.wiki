@@ -1,6 +1,6 @@
-MU Student Applications Security Request Form
+# MU Student Applications Security Request Form
 
-We are developing a web based application to process a paper security form system currently in place at Mizzou. We shall create user, admin, and technical accounts that are able to login to the system and view the form. They will then fill out the first section of the form which will then display the next sections after checking their FERPA score according to what they need.
+We are developing a php web based application to process a paper security form system currently in place at Mizzou. We shall create user, admin, and technical accounts that are able to login to the system and view the form. They will then fill out the first section of the form which will then display the next sections after checking their FERPA score according to what they need. This form will then be stored in a MySQL database that can later be accessed to be processed and either denied or accepted.
 
 Table of Contents:
 
