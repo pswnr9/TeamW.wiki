@@ -1,31 +1,46 @@
+### Meeting time:
+
 **2001G Engineering Library - Tuesday, November 3rd- 3:30-5:30** 
+
 Attendance: Courtney, Piper, Cody, Daniel, Mingqin, Tianbo
 
 
-Courtney Walker:
--Implementing the form form the example posted in Sprint 1. 
+### Courtney Walker:
+
+-Implementing the form form the example posted in Sprint 1.
+ 
 -Authorization form user interface. 
 
-Piper Williams: 
+### Piper Williams: 
+
 -Create Tech and Administration user interfaces after log in.
+
 -Testing: Link to Sprint 1 information. 
+
 -Add to the deployment instructions. 
 
-Cody Cameron: 
+### Cody Cameron: 
+
 -Finishing the other four access forms user interface. 
+
 -Setting up a header and footer file to link to each UI. 
 
 
-Daniel Murray:
+### Daniel Murray:
+
 -Functionality between database and UI.
+
 -Work on completing anything from Sprint 1 for the database. 
 
 
-Mingqin Tan:
+### Mingqin Tan:
+
 -Complete implementation of all data constraints/checks from forms in the UI. 
 
-Tianbo Wang:
+### Tianbo Wang:
+
 -Create student records access form user interface. 
+
 -Work with Daniel on database. 
 
 *NEED* 
