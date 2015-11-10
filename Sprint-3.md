@@ -7,28 +7,34 @@ Attendance: Courtney, Piper, Cody, Daniel, Mingqin, Tianbo
 # Responsibilities:
 
 ### Courtney Walker:
-
+-Deployment instructions. 
+-Testing scenarios https://github.com/pswnr9/TeamW/wiki/Testing-Scenarios
 
 
 ### Piper Williams: 
-
+-Sprint Documentation
+-Employee Homepage UI
 
 
 
 ### Cody Cameron: 
-
+-Final Deploy to group account
+-Cleaning up the CSS, making sure it all links to the separate css style page.
+-UI interactive elements properly linked. 
 
 
 ### Daniel Murray:
-
-
-
+-Finish any logic we forgot about.
 
 ### Mingqin Tan:
-
-
+-Change the forms into viewable PDFs. 
 
 ### Tianbo Wang:
+-Add constraints to database.
 
 
-*NEED* 
+### Prototype: 
+-Link to prototype http://groupw-cwc22.rhcloud.com/
+
+
+
