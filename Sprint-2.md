@@ -4,6 +4,7 @@
 
 Attendance: Courtney, Piper, Cody, Daniel, Mingqin, Tianbo
 
+# Responsibilities:
 
 ### Courtney Walker:
 
