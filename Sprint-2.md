@@ -18,6 +18,9 @@ Attendance: Courtney, Piper, Cody, Daniel, Mingqin, Tianbo
 
 -Testing: Link to Sprint 1 information. 
 
+-Testing scenarios https://github.com/pswnr9/TeamW/wiki/Testing-Scenarios
+
+
 -Add to the deployment instructions. 
 
 ### Cody Cameron: 
@@ -44,6 +47,9 @@ Attendance: Courtney, Piper, Cody, Daniel, Mingqin, Tianbo
 
 -Work with Daniel on database. 
 
-*NEED* 
-Development and testing scenarios. 
-Link to Prototype. 
+
+### Prototype: 
+-Link to prototype http://groupw-cwc22.rhcloud.com/
+
+
+
