@@ -14,6 +14,20 @@ Attendance: Courtney, Piper, Cody, Daniel, Mingqin, Tianbo
 
 https://github.com/pswnr9/TeamW/commit/b1277c2c3c455e8bda7f8f7f1dae4a1e0d676300
 
+https://github.com/pswnr9/TeamW/commit/8af7bb3b4c22818cdad2b2a3fdcb5942e739a7f5
+
+https://github.com/pswnr9/TeamW/commit/57639f365bdd4c4f0902fb511b8e30771fff9ee5
+
+https://github.com/pswnr9/TeamW/commit/3b24bf3a9f2e9131d34a8726819d35ce79fd2967
+
+https://github.com/pswnr9/TeamW/commit/c156a8752f006b7bcff27f7094989ae1c0e0a0b9
+
+https://github.com/pswnr9/TeamW/commit/2aa7b44beedaacc16a426e00ce960974b8de0e97
+
+https://github.com/pswnr9/TeamW/commit/c5fa7abc3e0b1b92947c734d0d1cca6275ebfd39
+
+https://github.com/pswnr9/TeamW/commit/bd6ece1588ecd75e3a89abed701e76677b1a4604
+
 ### Piper Williams: 
 
 -Create Tech and Administration user interfaces after log in.
