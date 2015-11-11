@@ -54,6 +54,8 @@ https://github.com/pswnr9/TeamW/commit/bd6ece1588ecd75e3a89abed701e76677b1a4604
 
 [Commit 1](https://github.com/pswnr9/TeamW/commit/ea2f4be5bf741460fef012eaf0c286a7295c8b77): finishing up the account model
 
+[Commit 2](https://github.com/pswnr9/TeamW/commit/4f3c88a144ec2c9df5441ee52c6a5f24b54a7a17): working on the form model
+
 
 ### Mingqin Tan:
 
