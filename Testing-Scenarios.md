@@ -4,3 +4,5 @@ There was not much to test this time around besides the log in and log out. Whic
 
 For Sprint 2 - 
 
+For this round of testing scenarios we were trying to get the log in and log out to run properly based on the database of users. We also wanted to get each page to navigate to one another based on the user logged in. 
+
