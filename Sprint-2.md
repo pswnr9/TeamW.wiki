@@ -52,6 +52,8 @@ https://github.com/pswnr9/TeamW/commit/bd6ece1588ecd75e3a89abed701e76677b1a4604
 
 -Work on completing anything from Sprint 1 for the database. 
 
+[Commit 1](https://github.com/pswnr9/TeamW/commit/ea2f4be5bf741460fef012eaf0c286a7295c8b77): finishing up the account model
+
 
 ### Mingqin Tan:
 
