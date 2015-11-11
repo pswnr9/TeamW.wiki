@@ -37,12 +37,12 @@ https://github.com/pswnr9/TeamW/commit/60038c66629807bbde2f8a774ffcbc6168178407
 https://github.com/pswnr9/TeamW/commit/60038c66629807bbde2f8a774ffcbc6168178407
 https://github.com/pswnr9/TeamW/commit/b16563b39a3737d5f7d1a5db66fc76c4c54ac992
 
--Testing: Link to Sprint 1 information. 
-
--Testing scenarios https://github.com/pswnr9/TeamW/wiki/Testing-Scenarios
+-Testing scenarios
+-https://github.com/pswnr9/TeamW/wiki/Testing-Scenarios
 
 
 -Add to the deployment instructions. 
+-https://github.com/pswnr9/TeamW/wiki/Deployment-Instructions
 
 ### Cody Cameron: 
 
