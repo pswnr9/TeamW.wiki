@@ -69,6 +69,13 @@ https://github.com/pswnr9/TeamW/commit/a6908ace394005fc13a82acad05af76d9d156024
 
 -Complete implementation of all data constraints/checks from forms in the UI. 
 
+[commit 1](https://github.com/pswnr9/TeamW/commit/6c0437ddad8f7561d576268059350e658f0d17c2): created form controllers and fixed some views and models.
+
+[commit 2](https://github.com/pswnr9/TeamW/commit/bb8a8a9af4233352ea15c1c1dcef36737af5ad42): completed most of the controller. Not reusable code.. will be refactored.
+
+[commit 3](https://github.com/pswnr9/TeamW/commit/a2a780eb8cb8d2fc8f0944b52c85cedca692a392): make login and registration work correctly.
+
+
 ### Tianbo Wang:
 
 -Create student records access form user interface. 
