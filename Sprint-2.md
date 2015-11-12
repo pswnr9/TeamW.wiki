@@ -75,6 +75,9 @@ https://github.com/pswnr9/TeamW/commit/a6908ace394005fc13a82acad05af76d9d156024
 
 -Work with Daniel on database. 
 
+[commit1](https://github.com/pswnr9/TeamW/commit/a42f0d4759ab8e88966d46ff77b82dac2eb68df2): added the second form
+
+[commit2](https://github.com/pswnr9/TeamW/commit/dbbf564844ff941487d1ba9621cccea68b6e5517): added the second form
 
 ### Prototype: 
 -Link to prototype http://groupw-cwc22.rhcloud.com/
