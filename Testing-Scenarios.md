@@ -4,5 +4,5 @@ There was not much to test this time around besides the log in and log out. Whic
 
 For Sprint 2 - 
 
-For this round of testing scenarios we were trying to get the log in  to run properly based on the database of users. So far we were able to complete the register from the prototype url plus (index.php/users/register). It sends the user (employee) then to the first form for submission. 
+For this round of testing scenarios we were trying to get the log in to run properly based on the database of users. So far, we were able to complete the register from the prototype url plus (index.php/users/register). It sends the user (employee only) then to the first form for submission. Everyone seems to have merged in their completed sections for this Sprint, but we don't have all of the links for the prototype working to view them yet. Only the home, register, and first form for employees are shown with the prototype. 
 
