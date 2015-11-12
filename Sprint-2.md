@@ -53,6 +53,9 @@ https://github.com/pswnr9/TeamW/commit/a6908ace394005fc13a82acad05af76d9d156024
 
 -Setting up a header and footer file to link to each UI. 
 
+-Setting everything up to work in Openshift.
+
+https://github.com/pswnr9/TeamW/commit/81e4f04efdf8a6dcd13c3aca3c8f83015479b63d
 
 ### Daniel Murray:
 
