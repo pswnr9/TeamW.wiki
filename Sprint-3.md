@@ -25,6 +25,7 @@ Attendance: Courtney, Piper, Cody, Daniel, Mingqin, Tianbo
 
 ### Daniel Murray:
 -Finish any logic we forgot about.
+-Add forms to the Database. 
 
 ### Mingqin Tan:
 -Change the forms into viewable PDFs. 
