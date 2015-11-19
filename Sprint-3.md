@@ -14,7 +14,14 @@ Attendance: Courtney, Piper, Cody, Daniel, Mingqin, Tianbo
 ### Piper Williams: 
 -Sprint Documentation
 -Employee Homepage UI
-https://github.com/pswnr9/TeamW/commit/13bbb6c2b651484e693201d5726bf056bbc7445a
+-Update Tech and Administration Pages 
+-https://github.com/pswnr9/TeamW/commit/13bbb6c2b651484e693201d5726bf056bbc7445a
+-https://github.com/pswnr9/TeamW/commit/ab4b361f88f4231e8b0c6df88e32589b852f5ed9
+-https://github.com/pswnr9/TeamW/commit/a5df535b5273abe3476d44f591f6940d05e1678e
+-https://github.com/pswnr9/TeamW/commit/cda3ab275c26e58d8785c262e488466a4db1649c
+-https://github.com/pswnr9/TeamW/commit/56600d8d73072567448286d3f73adbceadf63879
+-https://github.com/pswnr9/TeamW/commit/4535c7b7f07c1fc7e65e7feb111de04f519d0bd1
+
 
 
 
