@@ -10,6 +10,8 @@ Table of Contents:
 
 3. <a href="https://github.com/pswnr9/TeamW/wiki/Sprint-2">Sprint 2</a>
 
+4. <a href="https://github.com/pswnr9/TeamW/wiki/Sprint-3">Sprint 3</a>
+
 Group Members:
 
 Courtney Walker
