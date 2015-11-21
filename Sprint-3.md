@@ -35,7 +35,14 @@ Attendance: Courtney, Piper, Cody, Daniel, Mingqin, Tianbo
 
 ### Daniel Murray:
 -Finish any logic we forgot about.
+
 -Add forms to the Database. 
+
+-Mingqin handles the insertion of forms into the database so I started changing the form views to be viewable to an administrator if the information about that form is passed from the controller. I also tweaked the database
+
+[Sprint 3 Branch](https://github.com/pswnr9/TeamW/commit/19017773137a31b5a18d8c4df78a8d25feaaffbc)
+
+[Final Commit](https://github.com/pswnr9/TeamW/commit/d61e4dfa012b6c84b59d8d449a77fa6c4380f307)
 
 ### Mingqin Tan:
 -Change the forms into viewable PDFs. 
