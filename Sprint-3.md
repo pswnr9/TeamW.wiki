@@ -7,7 +7,8 @@ Attendance: Courtney, Piper, Cody, Daniel, Mingqin, Tianbo
 # Responsibilities:
 
 ### Courtney Walker:
--Deployment instructions. 
+-Deployment instructions https://github.com/pswnr9/TeamW/wiki/Deployment-Instructions 
+
 -Testing scenarios https://github.com/pswnr9/TeamW/wiki/Testing-Scenarios
 
 
@@ -45,6 +46,5 @@ Attendance: Courtney, Piper, Cody, Daniel, Mingqin, Tianbo
 
 ### Prototype: 
 -Link to prototype http://groupw-cwc22.rhcloud.com/
-
 
 
