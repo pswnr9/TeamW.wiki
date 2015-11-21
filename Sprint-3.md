@@ -40,8 +40,18 @@ Attendance: Courtney, Piper, Cody, Daniel, Mingqin, Tianbo
 ### Mingqin Tan:
 -Change the forms into viewable PDFs. 
 
+Didn't make the PDFs because it's not necessary. But changed the controller and model
+
+-https://github.com/pswnr9/TeamW/commit/45f85f5ae01be81f089f7b2e537ea297e11530ef
+
+-https://github.com/pswnr9/TeamW/commit/c771e67b37cbc7b9e8423a088f11af41bdc01268
+
 ### Tianbo Wang:
 -Add constraints to database.
+
+Actually did the controller
+
+-https://github.com/pswnr9/TeamW/commit/bedbfbc7ff3f0640d0e2921f4ebc8e7bcc289b50
 
 
 ### Prototype: 
