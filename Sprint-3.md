@@ -28,9 +28,19 @@ Attendance: Courtney, Piper, Cody, Daniel, Mingqin, Tianbo
 
 
 ### Cody Cameron: 
--Final Deploy to group account
--Cleaning up the CSS, making sure it all links to the separate css style page.
+-Final Deploy to group account on openshift
+
+-Cleaning up the CSS, making sure it all links to the separate css style page using headers and footers
+
+-Adding CSS to all of the forms that do not have any
+
 -UI interactive elements properly linked. 
+
+-https://github.com/pswnr9/TeamW/commit/bbcf0cee93e73e4db2ea3172c060a685c5ac225b
+
+-https://github.com/pswnr9/TeamW/commit/7a4638be23d87f1d4bf244575a2d773e37fcab35
+
+-https://github.com/pswnr9/TeamW/commit/361e6c396615e117e83d17b5f4d03d827e0a95ef
 
 
 ### Daniel Murray:
