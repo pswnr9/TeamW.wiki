@@ -8,5 +8,5 @@ For this round of testing scenarios we were trying to get the log in to run prop
 
 For Sprint 3 -
 
-For our last round of testing scenarios we had a lot of testing going on. Therefore, the group had to meet numerous times to help each other fix broken code and or errors. From sprint two we have moved on and got all the old forms that were not working to work. This week we added a couple more forms other than just for employees and they are all up and running. The CSS broke a few times with everyone merging their stuff but Cody, Piper, and myself were able to fix any problems that we saw. 
+For our last round of testing scenarios we had a lot of testing going on. Therefore, the group had to meet numerous times to help each other fix broken code and or errors. From sprint two we have moved on and got all the old forms that were not working to work. This week we added a couple more forms other than just for employees they are not yet all working but we have tried very hard to come as far as we have. The CSS broke a few times with everyone merging their stuff but Cody, Piper, and myself were able to fix any problems that we saw. 
 
